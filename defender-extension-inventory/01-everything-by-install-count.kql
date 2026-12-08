@@ -1,0 +1,11 @@
+DeviceTvmBrowserExtensions
+| join kind=leftouter (
+    DeviceInfo
+    | summarize arg_max(Timestamp, DeviceName) by DeviceId
+  ) on DeviceId
+| summarize Devices = dcount(DeviceId),
+    TurnedOn = dcountif(DeviceId, tostring(IsActivated) =~ "true"),
+    DeviceNames = make_set(DeviceName, 100),
+    Versions = make_set(ExtensionVersion)
+    by BrowserName, ExtensionName, ExtensionId, ExtensionRisk
+| order by Devices desc

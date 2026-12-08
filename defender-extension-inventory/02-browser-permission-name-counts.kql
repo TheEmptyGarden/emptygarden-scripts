@@ -1,0 +1,7 @@
+DeviceTvmBrowserExtensionsKB
+| where PermissionRisk in~ ("High", "Critical") and isnotempty(PermissionName)
+| summarize Extensions = dcount(strcat(BrowserName, "|", ExtensionId)),
+    ExampleExtensions = make_set(ExtensionName, 5),
+    Description = take_any(PermissionDescription)
+    by PermissionRisk, PermissionName
+| order by PermissionRisk asc, Extensions desc

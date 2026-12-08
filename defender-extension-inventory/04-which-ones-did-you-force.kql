@@ -1,0 +1,14 @@
+// Paste the IDs you force-install or normal-install, per browser
+let EdgeForced    = dynamic(["mfbcdcnpokpoajjciilocoachedjkima", "eimadpbcbfnmbkopoojfekhnkhdbieeh"]);
+let ChromeForced  = dynamic(["<chrome-extension-id>"]);
+let FirefoxForced = dynamic(["<firefox-extension-id>"]);
+DeviceTvmBrowserExtensions
+| extend InstalledBy = case(
+    BrowserName has "edge" and ExtensionId in (EdgeForced), "Policy",
+    BrowserName has "chrome" and ExtensionId in (ChromeForced), "Policy",
+    BrowserName has "firefox" and ExtensionId in (FirefoxForced), "Policy",
+    "User")
+| summarize Devices = dcount(DeviceId),
+    TurnedOn = dcountif(DeviceId, tostring(IsActivated) =~ "true")
+    by BrowserName, ExtensionName, ExtensionId, ExtensionRisk, InstalledBy
+| order by InstalledBy asc, Devices desc

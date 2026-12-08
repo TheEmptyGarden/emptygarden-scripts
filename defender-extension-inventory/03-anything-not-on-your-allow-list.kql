@@ -1,0 +1,13 @@
+// Paste the IDs from your ExtensionSettings JSON that are set to
+// allowed, force_installed, or normal_installed
+let Allowed = dynamic(["oplgganppgjhpihgciiifejplnnpodak", "hlepfoohegkhhmjieoechaddaejaokhf"]);
+let Forced  = dynamic(["mfbcdcnpokpoajjciilocoachedjkima", "eimadpbcbfnmbkopoojfekhnkhdbieeh"]);
+DeviceTvmBrowserExtensions
+| where not((BrowserName has "edge" and ExtensionId in (Allowed)) or (BrowserName has "edge" and ExtensionId in (Forced)))
+| join kind=leftouter (
+    DeviceInfo
+    | summarize arg_max(Timestamp, DeviceName) by DeviceId
+  ) on DeviceId
+| project DeviceName, BrowserName, ExtensionName, ExtensionId,
+    ExtensionVersion, ExtensionRisk, IsActivated
+| order by DeviceName asc, BrowserName asc

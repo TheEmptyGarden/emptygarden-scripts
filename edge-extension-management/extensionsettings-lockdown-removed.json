@@ -1,0 +1,28 @@
+{
+  "*": {
+    "installation_mode": "removed",
+    "allowed_types": ["extension", "hosted_app", "theme", "user_script"]
+  },
+  "oplgganppgjhpihgciiifejplnnpodak": {
+    "installation_mode": "allowed",
+    "override_update_url": false,
+    "toolbar_state": "default_hidden"
+  },
+  "hlepfoohegkhhmjieoechaddaejaokhf": {
+    "installation_mode": "allowed",
+    "override_update_url": false,
+    "toolbar_state": "default_hidden"
+  },
+  "mfbcdcnpokpoajjciilocoachedjkima": {
+    "installation_mode": "force_installed",
+    "update_url": "https://edge.microsoft.com/extensionwebstorebase/v1/crx",
+    "override_update_url": false,
+    "toolbar_state": "force_shown"
+  },
+  "eimadpbcbfnmbkopoojfekhnkhdbieeh": {
+    "installation_mode": "force_installed",
+    "update_url": "https://clients2.google.com/service/update2/crx",
+    "override_update_url": false,
+    "toolbar_state": "default_hidden"
+  }
+}
