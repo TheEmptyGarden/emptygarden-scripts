@@ -138,4 +138,4 @@ Device, Browser, Channel, Version, Major Version (number), Scope (Machine or Use
 
 ## License
 
-MIT License. See the LICENSE file.
+MIT License. See the [LICENSE](../LICENSE) file.

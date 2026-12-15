@@ -1,6 +1,0 @@
-"Run Time (UTC)","Source","Rows","Status","Note"
-"2026-12-15T04:06:00Z","Latest versions","14","OK",
-"2026-12-15T04:06:00Z","Intune Remediations","3","OK",
-"2026-12-15T04:06:00Z","Defender","11","OK",
-"2026-12-15T04:06:00Z","Discovered apps","11","OK",
-"2026-12-15T04:06:00Z","Warning","0","Warning","Edge Extended Stable: the Edge feed has no Windows x64 Stable release for major 156, so Latest.csv records the major only (156) and Extended Stable devices are compared on the major."
