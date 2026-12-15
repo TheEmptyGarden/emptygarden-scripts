@@ -1,0 +1,126 @@
+{
+ "schema": [],
+ "results": [
+  {
+   "DeviceId": "36f675cc81e74ef5e8e25d940ed90475",
+   "DeviceName": "contoso-pc01.contoso.com",
+   "AadDeviceId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "OSPlatform": "Windows11",
+   "Browser": "Edge",
+   "SoftwareName": "edge_chromium-based",
+   "SoftwareVersion": "159.0.4402.55",
+   "EndOfSupportStatus": "",
+   "EndOfSupportDate": ""
+  },
+  {
+   "DeviceId": "36f675cc81e74ef5e8e25d940ed90475",
+   "DeviceName": "contoso-pc01.contoso.com",
+   "AadDeviceId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "OSPlatform": "Windows11",
+   "Browser": "Chrome",
+   "SoftwareName": "chrome",
+   "SoftwareVersion": "158.0.8127.108",
+   "EndOfSupportStatus": "",
+   "EndOfSupportDate": ""
+  },
+  {
+   "DeviceId": "a170b33839263059f28c105d1fb17c23",
+   "DeviceName": "contoso-pc02.contoso.com",
+   "AadDeviceId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "OSPlatform": "Windows11",
+   "Browser": "Edge",
+   "SoftwareName": "edge_chromium-based",
+   "SoftwareVersion": "159.0.4402.55",
+   "EndOfSupportStatus": "",
+   "EndOfSupportDate": ""
+  },
+  {
+   "DeviceId": "a170b33839263059f28c105d1fb17c23",
+   "DeviceName": "contoso-pc02.contoso.com",
+   "AadDeviceId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "OSPlatform": "Windows11",
+   "Browser": "Chrome",
+   "SoftwareName": "chrome",
+   "SoftwareVersion": "158.0.8127.108",
+   "EndOfSupportStatus": "",
+   "EndOfSupportDate": ""
+  },
+  {
+   "DeviceId": "6b4cb2424a23d5962217beaddbc496cb",
+   "DeviceName": "contoso-cpc01.contoso.com",
+   "AadDeviceId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "OSPlatform": "Windows11",
+   "Browser": "Edge",
+   "SoftwareName": "edge_chromium-based",
+   "SoftwareVersion": "159.0.4402.55",
+   "EndOfSupportStatus": "",
+   "EndOfSupportDate": ""
+  },
+  {
+   "DeviceId": "6b4cb2424a23d5962217beaddbc496cb",
+   "DeviceName": "contoso-cpc01.contoso.com",
+   "AadDeviceId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "OSPlatform": "Windows11",
+   "Browser": "Chrome",
+   "SoftwareName": "chrome",
+   "SoftwareVersion": "158.0.8127.108",
+   "EndOfSupportStatus": "",
+   "EndOfSupportDate": ""
+  },
+  {
+   "DeviceId": "36f675cc81e74ef5e8e25d940ed90475",
+   "DeviceName": "contoso-pc01.contoso.com",
+   "AadDeviceId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "OSPlatform": "Windows11",
+   "Browser": "Firefox",
+   "SoftwareName": "firefox",
+   "SoftwareVersion": "160.0.1",
+   "EndOfSupportStatus": "",
+   "EndOfSupportDate": ""
+  },
+  {
+   "DeviceId": "a170b33839263059f28c105d1fb17c23",
+   "DeviceName": "contoso-pc02.contoso.com",
+   "AadDeviceId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "OSPlatform": "Windows11",
+   "Browser": "Firefox",
+   "SoftwareName": "firefox",
+   "SoftwareVersion": "162.0",
+   "EndOfSupportStatus": "",
+   "EndOfSupportDate": ""
+  },
+  {
+   "DeviceId": "a3f9c2e1b7d4058e6c1a2b3d4e5f60718293a4b5",
+   "DeviceName": "contoso-mac01.contoso.com",
+   "AadDeviceId": "5c1f6a0e-7d3b-4f2a-9c8e-2b6d4e1a9f30",
+   "OSPlatform": "macOS",
+   "Browser": "Edge",
+   "SoftwareName": "edge_chromium-based_for_mac",
+   "SoftwareVersion": "158.0.4370.92",
+   "EndOfSupportStatus": "",
+   "EndOfSupportDate": ""
+  },
+  {
+   "DeviceId": "a3f9c2e1b7d4058e6c1a2b3d4e5f60718293a4b5",
+   "DeviceName": "contoso-mac01.contoso.com",
+   "AadDeviceId": "5c1f6a0e-7d3b-4f2a-9c8e-2b6d4e1a9f30",
+   "OSPlatform": "macOS",
+   "Browser": "Chrome",
+   "SoftwareName": "chrome_for_mac",
+   "SoftwareVersion": "160.0.8195.19",
+   "EndOfSupportStatus": "",
+   "EndOfSupportDate": ""
+  },
+  {
+   "DeviceId": "a3f9c2e1b7d4058e6c1a2b3d4e5f60718293a4b5",
+   "DeviceName": "contoso-mac01.contoso.com",
+   "AadDeviceId": "5c1f6a0e-7d3b-4f2a-9c8e-2b6d4e1a9f30",
+   "OSPlatform": "macOS",
+   "Browser": "Firefox ESR",
+   "SoftwareName": "firefox_esr",
+   "SoftwareVersion": "140.9.0",
+   "EndOfSupportStatus": "EOS Version",
+   "EndOfSupportDate": "2026-09-15"
+  }
+ ]
+}
